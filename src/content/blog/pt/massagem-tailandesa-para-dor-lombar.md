@@ -128,4 +128,4 @@ Mas, quando acontece, procuro acolher esse processo com presença e respeito.
 
 ---
 
-**Tem dor lombar crônica e quer experimentar?** [Agenda a Thai Massage Tradicional de 2h](/agendar), ou o Thai Fusion de 1h se preferir um trabalho muscular mais direto, com óleo e foco na região que incomoda. Conversamos antes para entender sua história, e a gente trabalha juntos.
+**Tem dor lombar crônica e quer experimentar?** [Agenda a Thai Massage Tradicional de 2h](/agendar), ou o Thai Fusion de 1h30 se preferir um trabalho muscular mais direto, com óleo e foco na região que incomoda. Conversamos antes para entender sua história, e a gente trabalha juntos.

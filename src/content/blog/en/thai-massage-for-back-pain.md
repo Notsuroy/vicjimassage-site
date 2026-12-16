@@ -110,4 +110,4 @@ It doesn't have to happen. But if it does, welcome it. It's part of the work.
 
 ---
 
-**Have chronic lower back pain and want to try?** [Book the Traditional Thai Massage 2h](/en/book), or Thai Fusion (1h) if you prefer direct muscular work with oil, focused on the area that hurts. We talk first to understand your story, and we work together. Sessions in Itacaré, Bahia, Brazil. English-speaking, international clients welcome.
+**Have chronic lower back pain and want to try?** [Book the Traditional Thai Massage 2h](/en/book), or Thai Fusion (1h30) if you prefer direct muscular work with oil, focused on the area that hurts. We talk first to understand your story, and we work together. Sessions in Itacaré, Bahia, Brazil. English-speaking, international clients welcome.

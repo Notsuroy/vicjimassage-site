@@ -1,5 +1,5 @@
 {
-  "_note": "Three services. History: Liberacao de Quadril removed (Victor no longer offers it), briefly replaced by a pure Deep Tissue session, then corrected to Thai Fusion Massage from Victor's own description. Thai Fusion is a TABLE session (na maca) with oil combining Thai stretching and joint mobilization with deep tissue gliding; it is the only session using oil and the only one where the client undresses, so every no-oil / stay-clothed claim elsewhere must stay scoped to the two Thai sessions. DURATIONS: every number on the site is the HANDS-ON MASSAGE time (1h / 2h / 3h). Each session actually runs about 30 min longer (1h30 / 2h30 / 3h30 door to door) because of the intake and closing, but that is deliberately NOT advertised anywhere; Victor explains it on WhatsApp when booking. duration, durationISO, label, chipLabel and the metaTitles all carry the massage time so nothing on a card contradicts anything else. If the total ever goes back on the site, put it everywhere at once. PRICING: R$330 / R$420 / R$600, set 2026-12-15 (Suroy-directed, from Victor). Previous sets: 200/360/520 (Nov 2026), 250/450/650 (Sept 2026, reverse-engineered so a 20% October promo landed on 200/360/520). That promo ended; site.promo.active is false. Tier gaps are now uneven (90 then 180) and the entry session rose most in percentage terms (+65%). Prices and durations are Victor's and must not be altered without his sign-off. Services are ordered by ascending price; keep that order. The highlight flag stays on Thai Massage Tradicional, in the middle of the 3-up grid. cardList is a card-only override: when present ServicesGrid renders it instead of highlights + included, and the detail page ignores it.",
+  "_note": "Three services. History: Liberacao de Quadril removed (Victor no longer offers it), briefly replaced by a pure Deep Tissue session, then corrected to Thai Fusion Massage from Victor's own description. Thai Fusion is a TABLE session (na maca) with oil combining Thai stretching and joint mobilization with deep tissue gliding; it is the only session using oil and the only one where the client undresses, so every no-oil / stay-clothed claim elsewhere must stay scoped to the two Thai sessions. DURATIONS: every number on the site is the HANDS-ON MASSAGE time (1h30 / 2h / 3h). Thai Fusion went 1h to 1h30 on 2026-12-15: Victor stopped offering the 1h version. Each session actually runs about 30 min longer (1h30 / 2h30 / 3h30 door to door) because of the intake and closing, but that is deliberately NOT advertised anywhere; Victor explains it on WhatsApp when booking. duration, durationISO, label, chipLabel and the metaTitles all carry the massage time so nothing on a card contradicts anything else. If the total ever goes back on the site, put it everywhere at once. PRICING: R$330 / R$420 / R$600, set 2026-12-15 (Suroy-directed, from Victor). Previous sets: 200/360/520 (Nov 2026), 250/450/650 (Sept 2026, reverse-engineered so a 20% October promo landed on 200/360/520). That promo ended; site.promo.active is false. Tier gaps are now uneven (90 then 180) and the entry session rose most in percentage terms (+65%). Prices and durations are Victor's and must not be altered without his sign-off. Services are ordered by ascending price; keep that order. The highlight flag stays on Thai Massage Tradicional, in the middle of the 3-up grid. cardList is a card-only override: when present ServicesGrid renders it instead of highlights + included, and the detail page ignores it.",
   "currency": "BRL",
   "currencySymbol": "R$",
   "services": [
@@ -49,8 +49,8 @@
         }
       },
       "metaTitle": {
-        "pt": "Thai Fusion Massage em Itacaré · 1h · Vicji Massage",
-        "en": "Thai Fusion Massage in Itacaré · 1h · Vicji Massage"
+        "pt": "Thai Fusion Massage em Itacaré · 1h30 · Vicji Massage",
+        "en": "Thai Fusion Massage in Itacaré · 1h30 · Vicji Massage"
       },
       "metaDescription": {
         "pt": "Thai Fusion em Itacaré, Bahia: alongamentos da massagem tailandesa com deep tissue, na maca. Alívio muscular profundo e ganho de amplitude.",
@@ -90,17 +90,17 @@
       },
       "options": [
         {
-          "duration": "1h",
-          "durationISO": "PT1H",
+          "duration": "1h30",
+          "durationISO": "PT1H30M",
           "price": 330,
           "priceDisplay": "R$ 330",
           "label": {
-            "pt": "1 hora",
-            "en": "1 hour"
+            "pt": "1 hora e 30 minutos",
+            "en": "1 hour 30 minutes"
           },
           "chipLabel": {
-            "pt": "1 hora de massagem",
-            "en": "1 Hour Massage"
+            "pt": "1h30 de massagem",
+            "en": "1h30 Massage"
           }
         }
       ],
@@ -421,25 +421,25 @@
           "Três horas é o formato que mais se aproxima do que eu aprendi na Tailândia. Lá, sessões longas são o padrão e não a exceção. O trabalho é lento por natureza, e o tempo faz parte da técnica.",
           "A diferença para a sessão de duas horas não é apenas uma hora a mais de massagem. Com três horas, dá para percorrer as linhas de energia por completo, sustentar cada alongamento pelo tempo que o corpo pede em vez do tempo que o relógio permite, voltar em uma região que pediu mais atenção no meio do caminho, e ainda deixar um espaço largo de integração no final.",
           "É também a sessão em que o silêncio cabe. Em sessões mais curtas, a integração é um momento. Aqui ela é uma parte inteira do trabalho.",
-          "Indico a imersiva para quem já recebeu Thai Massage antes e quer aprofundar, e também para quem está de férias em Itacaré com uma tarde livre e quer usá-la inteira."
+          "Indico a imersiva para quem já recebeu Thai Massage antes e quer aprofundar, e também para quem tem uma tarde livre e quer usá-la inteira."
         ],
         "en": [
           "Three hours is the format closest to what I learned in Thailand. There, long sessions are the standard and not the exception. The work is slow by nature, and time is part of the technique.",
           "The difference from the two-hour session isn't simply one more hour of massage. With three hours, there's room to travel the energy lines completely, to sustain each stretch for as long as the body asks rather than as long as the clock allows, to return to an area that asked for more attention halfway through, and still leave a wide space for integration at the end.",
           "It's also the session where silence fits. In shorter sessions, integration is a moment. Here it becomes a whole part of the work.",
-          "I recommend the immersion for people who have received Thai Massage before and want to go deeper, and for anyone on holiday in Itacaré with a free afternoon who wants to use all of it."
+          "I recommend the immersion for people who have received Thai Massage before and want to go deeper, and for anyone with a free afternoon who wants to use all of it."
         ]
       },
       "forWhom": {
         "pt": [
           "Para quem já recebeu Thai Massage e quer aprofundar a experiência;",
-          "Para quem está viajando e tem uma tarde inteira livre em Itacaré;",
+          "Para quem está viajando e tem uma tarde inteira livre;",
           "Para quem carrega tensão antiga e sente que uma sessão curta só arranha a superfície;",
           "Para quem quer o formato mais próximo do que se pratica na Tailândia."
         ],
         "en": [
           "If you've received Thai Massage before and want to go deeper;",
-          "If you're travelling and have a whole free afternoon in Itacaré;",
+          "If you're travelling and have a whole free afternoon;",
           "If you carry long-held tension and feel a short session only scratches the surface;",
           "If you want the format closest to how it's practised in Thailand."
         ]
@@ -557,7 +557,7 @@
       {
         "label": "A Massagem",
         "icon": "🌿",
-        "body": "Sobre o tatame, com música de fundo. Combina alongamentos passivos inspirados no yoga, pressões rítmicas e toques conscientes nos pontos de energia. O toque é firme e meditativo, levando o corpo a um estado profundo de liberação. Dos pés à cabeça, com enfoque específico no que cada corpo precisa."
+        "body": "Em um ambiente preparado. Combina alongamentos passivos inspirados no yoga, pressões rítmicas e toques conscientes nos pontos de energia. O toque é firme e meditativo, levando o corpo a um estado profundo de liberação. Dos pés à cabeça, com enfoque específico no que cada corpo precisa."
       },
       {
         "label": "Integração e Silêncio",
@@ -584,7 +584,7 @@
       {
         "label": "The Massage",
         "icon": "🌿",
-        "body": "On the futon, with traditional music. Passive yoga-inspired stretches, rhythmic pressure, conscious touch on the energy points. The touch is firm and meditative, taking the body to a deep state of release. Head to toe, with specific focus on what each body needs."
+        "body": "In a prepared space. Passive yoga-inspired stretches, rhythmic pressure, conscious touch on the energy points. The touch is firm and meditative, taking the body to a deep state of release. Head to toe, with specific focus on what each body needs."
       },
       {
         "label": "Integration and Silence",
@@ -600,12 +600,12 @@
   },
   "preparation": {
     "pt": [
-      "Camiseta e calça confortáveis (algodão ou leggings)",
+      "Roupas confortáveis",
       "Sem acessórios ou maquiagem, se possível",
       "Estômago vazio, ou pelo menos 2h após a refeição"
     ],
     "en": [
-      "Comfortable t-shirt and pants (cotton or leggings)",
+      "Comfortable clothes",
       "No jewelry or makeup if possible",
       "Empty stomach, or at least 2h after a meal"
     ]

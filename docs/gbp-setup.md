@@ -184,7 +184,7 @@ Add each session as a separate Service:
 - **Description:** A experiência completa. Cabeça aos pés, com tempo suficiente para o sistema nervoso entrar em coerência. Ideal para quem está há muito tempo sem parar. Trabalho profundo nos três níveis: físico, energético, espiritual.
 
 ### Service 3
-- **Name:** Thai Fusion Massage, 1h
+- **Name:** Thai Fusion Massage, 1h30
 - **Category:** Massagem
 - **Price:** R$ 330
 - **Description:** Sessão na maca que combina os alongamentos e as mobilizações da massagem tailandesa com deep tissue. Alívio muscular profundo, mobilização articular, ganho de amplitude, performance nos treinos e relaxamento mental e corporal.
